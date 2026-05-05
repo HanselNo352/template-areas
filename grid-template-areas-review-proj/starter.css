@@ -1,0 +1,71 @@
+/* Noah Hansel */
+/* Grid Practice */
+/* 05/05/2026 */
+
+/* Reset rule */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Define CSS variables */
+:root {
+  --font-size: 16px;
+  --aquamarine: rgb(127, 255, 212);
+  --white: #fff;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+.wrapper {
+    display: grid;
+    width: 750px;
+    height: 600px;
+    margin: 0 auto;
+    grid-template-areas: 
+    "header header header"
+    "aside content-2 content-1"
+    "aside content-3 content-3"
+    "footer footer footer";
+}
+
+header {
+    grid-area: header;
+    background-color: red;
+    padding: 10px;
+}
+
+aside {
+    grid-area: aside;
+    background-color: blue;
+    padding: 10px;
+}
+
+.content-1 {
+    grid-area: content-1;
+    background-color: green;
+    padding: 10px;
+}
+
+.content-2 {
+    grid-area: content-2;
+    background-color: yellow;
+    padding: 10px;
+}
+
+.content-3 {
+    grid-area: content-3;
+    background-color: purple;
+    padding: 10px;
+}
+
+footer {
+    grid-area: footer;
+    background-color: aquamarine;
+    padding: 10px;
+}
+
+
